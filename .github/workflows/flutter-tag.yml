@@ -1,6 +1,6 @@
-name: OnlineDeskTop Release Build
+name: aiDesk Release Build
 
-# Run manually (Actions -> "OnlineDeskTop Release Build" -> Run workflow) to publish
+# Run manually (Actions -> "aiDesk Release Build" -> Run workflow) to publish
 # a "nightly" pre-release, or push a tag like v1.0.0 to publish a versioned release.
 on:
   workflow_dispatch:

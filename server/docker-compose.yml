@@ -1,4 +1,4 @@
-# OnlineDeskTop server: hbbs (ID / rendezvous) + hbbr (relay).
+# aiDesk server: hbbs (ID / rendezvous) + hbbr (relay).
 # Ports: 21115/tcp, 21116/tcp+udp, 21117/tcp (21118-21119/tcp only for the web client).
 services:
   hbbs:
