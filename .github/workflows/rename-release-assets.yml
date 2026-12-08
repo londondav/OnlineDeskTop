@@ -1,6 +1,6 @@
 name: Rename release assets
 
-# Renames release files rustdesk-* -> OnlineDeskTop-*.
+# Renames release files rustdesk-* -> aiDesk-*.
 # The build itself keeps the upstream file names (other jobs depend on them);
 # this runs after publishing. Can also be started manually for any release tag.
 on:
@@ -36,7 +36,7 @@ jobs:
               rustdesk*) ;;
               *) continue ;;
             esac
-            new="OnlineDeskTop${name#rustdesk}"
+            new="aiDesk${name#rustdesk}"
             # a rebuild of the same tag re-uploads rustdesk-*; drop the stale renamed copy first
             old_id=$(printf '%s\n' "$assets" | awk -F'\t' -v n="$new" '$2==n {print $1}')
             if [ -n "$old_id" ]; then

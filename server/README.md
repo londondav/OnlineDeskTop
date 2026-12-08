@@ -1,4 +1,4 @@
-# Сервер OnlineDeskTop
+# Сервер aiDesk
 
 Сервер нужен, чтобы устройства находили друг друга по ID. Если прямое соединение не получается, он ещё и передаёт трафик между ними.
 Внутри два процесса из `rustdesk/rustdesk-server`:
@@ -22,8 +22,8 @@
 
 ```bash
 apt update && apt install -y git
-git clone https://github.com/<ваш-логин>/OnlineDeskTop.git
-bash OnlineDeskTop/server/install.sh
+git clone https://github.com/<ваш-логин>/aiDesk.git
+bash aiDesk/server/install.sh
 ```
 
 В конце скрипт выведет **адрес сервера** и **публичный ключ**.
@@ -46,10 +46,10 @@ pub const RS_PUB_KEY: &str = "ПУБЛИЧНЫЙ_КЛЮЧ";
 ## Обслуживание
 
 ```bash
-cd /opt/onlinedesktop
+cd /opt/aidesk
 docker compose logs -f            # логи
 docker compose pull && docker compose up -d   # обновление
 ```
 
-Файл `/opt/onlinedesktop/data/id_ed25519` — это секретный ключ сервера. Сделайте его копию.
+Файл `/opt/aidesk/data/id_ed25519` — это секретный ключ сервера. Сделайте его копию.
 Если ключ потеряется, клиентам понадобится новая сборка или новый ключ в настройках.

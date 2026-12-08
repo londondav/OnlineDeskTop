@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Installs the OnlineDeskTop server on a fresh Ubuntu/Debian VPS.
+# Installs the aiDesk server on a fresh Ubuntu/Debian VPS.
 # Usage (as root):  bash install.sh
 set -euo pipefail
 
-DIR=/opt/onlinedesktop
+DIR=/opt/aidesk
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 if ! command -v docker >/dev/null 2>&1; then
@@ -33,7 +33,7 @@ done
 IP="$(curl -fsS https://api.ipify.org || hostname -I | awk '{print $1}')"
 echo
 echo "=============================================="
-echo " OnlineDeskTop server is running"
+echo " aiDesk server is running"
 echo " Server address : $IP"
 echo " Public key     : $(cat "$DIR/data/id_ed25519.pub")"
 echo "=============================================="

@@ -61,5 +61,5 @@ flutter/web/
 # Local git worktrees
 .worktrees/
 
-# OnlineDeskTop server runtime data (contains the private key)
+# aiDesk server runtime data (contains the private key)
 server/data/

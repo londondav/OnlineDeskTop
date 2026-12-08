@@ -1,6 +1,6 @@
-# OnlineDeskTop
+# aiDesk
 
-OnlineDeskTop — приложение для удалённого доступа к рабочему столу. Это форк открытого проекта
+aiDesk — приложение для удалённого доступа к рабочему столу. Это форк открытого проекта
 [RustDesk](https://github.com/rustdesk/rustdesk) (лицензия AGPL-3.0, см. `LICENCE`).
 Основа — RustDesk 1.5.3, коммит `8e1433d4a24852302700c4dd54e8b901f350077c` от 21.11.2026.
 
@@ -8,30 +8,30 @@ OnlineDeskTop — приложение для удалённого доступ�
 
 | Где | Что |
 |---|---|
-| `libs/hbb_common/src/config.rs` | имя приложения `OnlineDeskTop`; адрес сервера и ключ (`RENDEZVOUS_SERVERS`, `RS_PUB_KEY`) |
+| `libs/hbb_common/src/config.rs` | имя приложения `aiDesk`; адрес сервера и ключ (`RENDEZVOUS_SERVERS`, `RS_PUB_KEY`) |
 | Windows (`flutter/windows/runner`, `Cargo.toml`) | название программы и описание файла |
-| macOS (`flutter/macos`, `build.py`, `res/osx-dist.sh`, CI) | пакет `OnlineDeskTop.app` |
+| macOS (`flutter/macos`, `build.py`, `res/osx-dist.sh`, CI) | пакет `aiDesk.app` |
 | iOS (`flutter/ios/Runner/Info.plist`) | название на экране |
-| Android (`flutter/android`) | название, уведомления, `applicationId = com.onlinedesktop.app` (ставится рядом с RustDesk и не конфликтует с ним) |
+| Android (`flutter/android`) | название, уведомления, `applicationId = com.aidesk.app` (ставится рядом с RustDesk и не конфликтует с ним) |
 | Linux (`res/*.desktop`) | название в меню |
 | `.github/workflows` | сборка запускается вручную или по тегу, ночные и служебные сборки RustDesk удалены |
 | `server/` | готовый сервер: docker-compose, скрипт установки и инструкция |
 
 Названия файлов внутри сборки (`rustdesk.exe`, `librustdesk.dll` и т. п.) остались прежними, чтобы не сломать сборочные скрипты.
-Пользователь видит название OnlineDeskTop: при установке на Windows программа копируется в `C:\Program Files\OnlineDeskTop\OnlineDeskTop.exe`.
+Пользователь видит название aiDesk: при установке на Windows программа копируется в `C:\Program Files\aiDesk\aiDesk.exe`.
 
 ## Как собрать
 
 Сборка идёт в облаке GitHub Actions. Для публичного репозитория это бесплатно.
 
-1. Создайте на GitHub пустой репозиторий `OnlineDeskTop`, без README.
+1. Создайте на GitHub пустой репозиторий `aiDesk`, без README.
 2. Загрузите в него код:
    ```powershell
-   git remote add origin https://github.com/<ваш-логин>/OnlineDeskTop.git
+   git remote add origin https://github.com/<ваш-логин>/aiDesk.git
    git push -u origin master
    ```
 3. На GitHub откройте **Actions** и включите workflows.
-4. Выберите **OnlineDeskTop Release Build → Run workflow**. Сборка займёт примерно 1–2 часа.
+4. Выберите **aiDesk Release Build → Run workflow**. Сборка займёт примерно 1–2 часа.
 5. Готовые файлы появятся в **Releases → nightly**.
    Для версии с номером: `git tag v1.0.0` и `git push origin v1.0.0`.
 
