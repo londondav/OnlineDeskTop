@@ -1,4 +1,4 @@
-# aiDesk
+# 2026.12.08 TZ_aiDesk_Описание, что изменено относительно RustDesk и как собрать (прежнее название: aiDesk)
 
 aiDesk — приложение для удалённого доступа к рабочему столу. Это форк открытого проекта
 [RustDesk](https://github.com/rustdesk/rustdesk) (лицензия AGPL-3.0, см. `LICENCE`).
